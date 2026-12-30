@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bukass Screen</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f3f5;color:#252525;font-family:Arial,sans-serif}
+header{background:#4b5563;color:white;padding:25px;text-align:center}
+main{max-width:450px;margin:35px auto;padding:20px}
+.card{background:white;border:1px solid #ddd;border-radius:12px;padding:24px}
+h2{text-align:center}
+p{line-height:1.6;color:#555;text-align:center}
+button{width:100%;padding:15px;border:0;border-radius:8px;background:#4b5563;color:white;font-size:16px;margin-top:12px}
+input{width:100%;padding:14px;border:1px solid #ccc;border-radius:8px;margin-top:8px}
+.note{font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Bukass Screen</h1>
+<p style="color:white">Private Screen Sharing</p>
+</header>
+<main>
+<div class="card">
+<h2>Share Your Screen</h2>
+<p>Start a screen-sharing session and let another person view your screen with your permission.</p>
+<button onclick="shareScreen()">Share My Screen</button>
+<hr>
+<h2>Watch a Screen</h2>
+<p>Enter the private room code provided by the person sharing.</p>
+<input id="room" placeholder="Enter room code">
+<button onclick="joinRoom()">Watch Screen</button>
+<p class="note">Screen sharing requires the other person's knowledge and approval. This page is a starting design; live connection is not set up yet.</p>
+</div>
+</main>
+<script>
+function shareScreen(){
+alert("Live screen sharing is not connected yet. The person sharing must approve the Android screen-sharing prompt when we add the secure connection.");
+}
+function joinRoom(){
+let room=document.getElementById("room").value.trim();
+if(!room){alert("Please enter a room code.");return;}
+alert("Room "+room+" is not connected yet. We will add the secure connection next.");
+}
+</script>
+</body>
+</html>
